@@ -6,4 +6,5 @@ Effort is made to flatten code such that a given pattern is self-contained in on
 Content is born out of my day-to-day R&D in wireless systems, drawing on subset material commercially not terribly sensitive. I will be updating repository sporadically as I go.
 
 Cheers,
+
 -Mo
